@@ -76,7 +76,7 @@ CRUD = **C**reate - **R**ead - **U**pdate - **D**elete
 :::
 
 ::: notes
-Vgl. Lernkarte AP2 2025 Nr. 116: ohne HTML, nur CRUD
+Vgl. Lernkarte AP2 2025 Nr. 116: ohne HTTP, nur CRUD
 :::
 
 
